@@ -70,13 +70,13 @@
     }
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@resvg/resvg-js": "^2.6.2",
-    "@typescript-eslint/eslint-plugin": "^8.73.0",
-    "@typescript-eslint/parser": "^8.73.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^2.0.0",
     "eslint": "^9.0.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "^5.5.0",
     "vitest": "^4.1.11"
   }
